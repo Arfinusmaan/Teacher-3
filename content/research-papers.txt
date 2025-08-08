@@ -1,0 +1,48 @@
+SELECTED PUBLICATIONS
+====================
+
+2024 Publications:
+- "Artificial Intelligence in Personalized Learning: A Comprehensive Framework"
+  Journal: Journal of Educational Technology Research
+  Citations: 127
+  Impact: Groundbreaking framework for AI implementation in education
+
+- "Digital Transformation in Academic Institutions: Lessons from the Pandemic"
+  Journal: Educational Innovation Quarterly
+  Citations: 203
+  Impact: Comprehensive analysis of remote learning adoption
+
+2023 Publications:
+- "Cognitive Load Theory in Modern Classroom Design"
+  Journal: Cognitive Science in Education
+  Citations: 156
+  Impact: Practical applications of cognitive science in learning environments
+
+- "Interdisciplinary Learning: Breaking Down Academic Silos"
+  Journal: International Education Review
+  Citations: 89
+  Impact: Methodologies for cross-disciplinary curriculum development
+
+2022 Publications:
+- "The Future of Academic Mentorship in Digital Age"
+  Journal: Mentorship in Higher Education
+  Citations: 134
+  Impact: Evolution of mentorship models with technology integration
+
+- "Sustainable Education Practices for Global Development"
+  Journal: Global Education Review
+  Citations: 178
+  Impact: Framework for environmentally conscious educational practices
+
+Earlier Significant Works:
+- "Transformative Learning in Higher Education" (2019) - 245 citations
+- "Technology Integration in Classroom Instruction" (2017) - 189 citations
+- "Student-Centered Learning Approaches" (2015) - 267 citations
+- "Assessment and Evaluation in Modern Education" (2013) - 198 citations
+
+Research Metrics:
+- Total Publications: 85+
+- Total Citations: 3,200+
+- H-Index: 32
+- Research Impact Factor: Top 5% in Educational Sciences
+- International Collaborations: 25+ countries
